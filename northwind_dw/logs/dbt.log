@@ -1,0 +1,119 @@
+[0m15:30:40.388277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D09FC49D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D09C9996D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A22BBC50>]}
+
+
+============================== 15:30:40.397096 | 97d3e666-4ba7-4221-881e-16ebc32f420e ==============================
+[0m15:30:40.397096 [info ] [MainThread]: Running with dbt=1.12.7
+[0m15:30:40.399327 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\NEC_VK210\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m15:30:40.775824 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\NEC_VK210\.dbt
+[0m15:33:19.627338 [debug] [MainThread]: Starter project path: C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\.venv\Lib\site-packages\dbt\include\starter_project
+[0m15:33:19.691729 [info ] [MainThread]: Setting up your profile.
+[0m15:34:28.597171 [info ] [MainThread]: Profile northwind_dw written to C:\Users\NEC_VK210\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m15:34:28.633714 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m15:34:28.635326 [info ] [MainThread]: dbt version: 1.12.7
+[0m15:34:28.636192 [info ] [MainThread]: python version: 3.13.14
+[0m15:34:28.637187 [info ] [MainThread]: python path: C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\.venv\Scripts\python.exe
+[0m15:34:28.638106 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m15:34:28.803324 [info ] [MainThread]: Using profiles dir at C:\Users\NEC_VK210\.dbt
+[0m15:34:28.804413 [info ] [MainThread]: Using profiles.yml file at C:\Users\NEC_VK210\.dbt\profiles.yml
+[0m15:34:28.805239 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\northwind_dw\dbt_project.yml
+[0m15:34:28.811105 [info ] [MainThread]: adapter type: duckdb
+[0m15:34:28.812061 [info ] [MainThread]: adapter version: 1.11.1
+[0m15:34:29.121302 [info ] [MainThread]: Configuration:
+[0m15:34:29.122341 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:34:29.123433 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:34:29.124323 [info ] [MainThread]: Required dependencies:
+[0m15:34:29.125192 [debug] [MainThread]: Executing "git --help"
+[0m15:34:29.205175 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:34:29.205930 [debug] [MainThread]: STDERR: "b''"
+[0m15:34:29.206528 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:34:29.207314 [info ] [MainThread]: Connection:
+[0m15:34:29.208140 [info ] [MainThread]:   database: dev
+[0m15:34:29.209060 [info ] [MainThread]:   schema: main
+[0m15:34:29.209874 [info ] [MainThread]:   path: dev.duckdb
+[0m15:34:29.210711 [info ] [MainThread]:   config_options: None
+[0m15:34:29.211548 [info ] [MainThread]:   extensions: None
+[0m15:34:29.212593 [info ] [MainThread]:   settings: {}
+[0m15:34:29.213812 [info ] [MainThread]:   external_root: .
+[0m15:34:29.214661 [info ] [MainThread]:   use_credential_provider: None
+[0m15:34:29.215388 [info ] [MainThread]:   attach: None
+[0m15:34:29.216160 [info ] [MainThread]:   filesystems: None
+[0m15:34:29.216995 [info ] [MainThread]:   remote: None
+[0m15:34:29.217698 [info ] [MainThread]:   plugins: None
+[0m15:34:29.219093 [info ] [MainThread]:   disable_transactions: False
+[0m15:34:29.222714 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m15:34:29.823934 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m15:34:34.851431 [debug] [MainThread]: Using duckdb connection "debug"
+[0m15:34:34.852503 [debug] [MainThread]: On debug: select 1 as id
+[0m15:34:34.853304 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:34:35.290930 [debug] [MainThread]: SQL status: OK in 0.437 seconds
+[0m15:34:35.293320 [debug] [MainThread]: On debug: Close
+[0m15:34:35.295570 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:34:35.297119 [info ] [MainThread]: [32mAll checks passed![0m
+[0m15:34:35.298507 [info ] [MainThread]: Your new dbt project "northwind_dw" was created!
+Initialized new project in C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\northwind_dw\northwind_dw
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:34:35.301893 [debug] [MainThread]: Command `dbt init` succeeded at 15:34:35.301529 after 235.33 seconds
+[0m15:34:35.302934 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:34:35.304037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A29EEFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A214FAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A2AE8D10>]}
+[0m15:34:35.305342 [debug] [MainThread]: Flushing usage events
+[0m15:34:38.231907 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:26:45.481087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD37951D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD347996D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD3A2239D0>]}
+
+
+============================== 02:26:45.555102 | 8e5eaa46-7f0f-4829-a0aa-1559ce905fb0 ==============================
+[0m02:26:45.555102 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:26:45.567399 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\NEC_VK210\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m02:26:45.577228 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:26:45.619163 [debug] [MainThread]: Command `dbt run` failed at 02:26:45.616900 after 1.16 seconds
+[0m02:26:45.634667 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD3A21B490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD39FBFAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD3A256580>]}
+[0m02:26:45.644670 [debug] [MainThread]: Flushing usage events
+[0m02:26:51.751462 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:29:31.596017 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD4061D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD0E996D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD6A23B10>]}
+
+
+============================== 02:29:31.614453 | 7295ef50-0724-4696-9bee-9363d8a736b2 ==============================
+[0m02:29:31.614453 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:29:31.616988 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\NEC_VK210\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m02:29:31.618876 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:29:31.622143 [debug] [MainThread]: Command `dbt run` failed at 02:29:31.621732 after 0.48 seconds
+[0m02:29:31.623607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD6A1B490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD67BFAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FD6A56580>]}
+[0m02:29:31.625619 [debug] [MainThread]: Flushing usage events
+[0m02:29:41.782611 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:35:09.594928 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C91471D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C8E2996D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C93E23B10>]}
+
+
+============================== 02:35:09.616365 | a61db16e-d96a-4138-ae4d-77b695927f76 ==============================
+[0m02:35:09.616365 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:35:09.619042 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\NEC_VK210\\.dbt', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m02:35:09.620852 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\NEC_VK210\Downloads\nw_dw_683020260-6\northwind_dw\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:35:09.625176 [debug] [MainThread]: Command `dbt run` failed at 02:35:09.624759 after 0.61 seconds
+[0m02:35:09.626462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C93E1B490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C93BBFAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C93E56580>]}
+[0m02:35:09.627854 [debug] [MainThread]: Flushing usage events
+[0m02:35:23.827256 [debug] [MainThread]: An error was encountered while trying to flush usage events
